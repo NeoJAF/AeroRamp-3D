@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>AeroRamp 3D - WebGL Simulador</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <style>
+    body { margin: 0; padding: 0; overflow: hidden; background-color: #3d4759; }
+    #hud {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      color: white;
+      font-family: 'Helvetica', 'Arial', sans-serif;
+      font-size: 13px;
+      font-weight: bold;
+      pointer-events: none;
+      text-shadow: 1px 1px 2px black;
+      line-height: 1.5;
+      background: rgba(20, 26, 36, 0.78);
+      padding: 12px 16px;
+      border-left: 4px solid #1258a8;
+      border-radius: 4px;
+    }
+    #panel-inspector {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 280px;
+      color: #f0f4f8;
+      font-family: 'Helvetica', 'Arial', sans-serif;
+      font-size: 13px;
+      background: rgba(18, 24, 34, 0.88);
+      padding: 14px 16px;
+      border-top: 4px solid #f8ca0c;
+      border-radius: 4px;
+      pointer-events: none;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+      line-height: 1.6;
+    }
+    .titulo-panel {
+      font-size: 14px;
+      font-weight: bold;
+      color: #f8ca0c;
+      border-bottom: 1px solid #3a4659;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+    }
+    .alerta-roja { color: #ff3333; font-weight: bold; }
+    .alerta-verde { color: #33ff55; font-weight: bold; }
+    .etiqueta { color: #9aa8bc; }
+  </style>
+</head>
+<body>
+  <div id="panel-inspector"></div>
+  <div id="hud"></div>
+  <script src="sketch.js"></script>
+</body>
+</html>
